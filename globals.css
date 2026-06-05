@@ -1,0 +1,28 @@
+:root {
+  --cream: #F5F0E8;
+  --sand: #E8DDD0;
+  --brown: #8B6F5E;
+  --dark: #2C1810;
+  --accent: #C4A882;
+  --danger: #C0392B;
+  --success: #27AE60;
+  --warn: #E67E22;
+  --mirror: #5B4FCF;
+  --copy: #C4882A;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Cairo', sans-serif;
+  background: var(--cream);
+  color: var(--dark);
+  min-height: 100vh;
+}
+
+button { cursor: pointer; font-family: 'Cairo', sans-serif; }
+
+input, select, textarea {
+  font-family: 'Cairo', sans-serif;
+  outline: none;
+}
